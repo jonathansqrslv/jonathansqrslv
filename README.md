@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Jonathan Siqueira, Design Engineer & Creative Technologist. Building AI-driven interfaces, scalable design systems, and front-end experiences." src="./assets/header-light.svg" width="100%">
+  <img alt="Jonathan Siqueira, Design Engineer & Senior Product Designer. Building AI-driven interfaces, scalable design systems, and front-end experiences." src="./assets/header-light.svg" width="100%">
 </picture>
 
 [Portfolio](https://jonathansiqueira.blog/) · [LinkedIn](https://www.linkedin.com/in/jonathansiqueira/)
 
 ## About
 
-10+ years designing and building digital experiences across CX, e-commerce, marketing, and product ecosystems.
+8+ years designing and building digital experiences across CX, e-commerce, marketing, and product ecosystems.
 
 Bridging design and engineering through scalable UI, front-end architecture, prototyping, and AI-driven workflows.
 
