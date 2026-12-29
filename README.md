@@ -39,5 +39,5 @@ Bridging design and engineering through scalable UI, front-end architecture, pro
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img alt="Stack: JavaScript, TypeScript, CSS, React, Next.js. Tools: Opencode, Openpencil, Claude Code, Codex, Figma, Git, GitHub / GitLab, REST APIs, Framer" src="./assets/stack-light.svg" width="100%">
+  <img alt="Stack: JavaScript, TypeScript, CSS, React, Next.js. Tools: Opencode, Openpencil, Claude Code, Codex, Grok Bot, Figma, Git, GitHub / GitLab, REST APIs, Framer" src="./assets/stack-light.svg" width="100%">
 </picture>
